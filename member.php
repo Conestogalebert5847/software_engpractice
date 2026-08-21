@@ -1,15 +1,15 @@
 <html>
-<head><title>Members only page</title></head>
+<head><title>Member View Screen</title></head>
 <body> 
 
-    <h1>Members only page</h1> 
+    <h1>Members Dashboard</h1> 
     <p>Exclusive content for members only</p>
     <?php
         error_reporting(E_ALL); ini_set('display_errors', 1);
         session_start();
-        if(isset($_SESSION['username']) && isset($_SESSION['password'])) {
+        if(isset($_SESSION['USER']) && isset($_SESSION['PASS'])) {
             // User is authenticated
-            echo 'Welcome ' . $_SESSION['username'];
+            echo 'Welcome ' . $_SESSION['USER'];
             echo '<p>Members ONLY content </p>';
             echo '<p>Please click <a href=\'logout.php\'>here</a> to log out</p>';
 
@@ -52,7 +52,9 @@
                     $result = $statement->execute($params);
                 }
             }
-        }    
+        } else {
+            echo "Quit digging around the root files dangit!\n";
+        } 
     ?>
 </body>
 </html>

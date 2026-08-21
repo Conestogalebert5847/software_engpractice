@@ -24,11 +24,11 @@ $query = 'INSERT INTO Exhibit_NA (name, type, weight_kg, age, monthlyVisits, sta
             VALUES(:name, :type, :weight_kg, :age, :monthlyVisits, :startDate)';
 $statement = $db->prepare($query);
 $params = [
-    'name' => "Brewster",
-    'type' => "Bald Eagle",
-    'weight_kg' => 23.2,
-    'age' => 3,
-    'monthlyVisits' => 0,
+    'name' => "Halluva",
+    'type' => "Hippo",
+    'weight_kg' => 400.5,
+    'age' => 6,
+    'monthlyVisits' => 10,
     'startDate' => $curdate
 ];
 $result = $statement->execute($params);
